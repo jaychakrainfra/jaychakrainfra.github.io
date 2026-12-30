@@ -11,7 +11,7 @@ Then open http://localhost:8000 (or just double-click `index.html`).
 ## Update content
 - **Projects:** In `projects.js`. Put photos in `images\` and set `image: "images/photo.jpg"`.
 - **WhatsApp number:** In `config.js` (country code + number, digits only).
-- **Contact details & stats:** In `index.html` (search for `7032121512`, `pcpnaidu7@gmail.com`, and `data-count`).
+- **Contact details & stats:** In `index.html` (search for `7032121512`, `info@jaychakrainfra.com`, and `data-count`).
 
 ## Publish changes
 ```
